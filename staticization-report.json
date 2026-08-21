@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "project": "project-13143197",
+  "generated_at": "2026-08-21 14:32:36",
+  "chrome": "E:\\playwright-browsers\\chromium-1187\\chrome-win\\chrome.exe",
+  "routes": [
+    "/",
+    "/about",
+    "/category",
+    "/detail/basketball-summer",
+    "/detail/beast-tamer-summit",
+    "/detail/corridor-of-memories",
+    "/detail/falling-for-you-slowly",
+    "/detail/little-lady-of-changan",
+    "/detail/love-at-the-library",
+    "/detail/love-signal",
+    "/detail/maze-of-fog",
+    "/detail/midnight-lab",
+    "/detail/neighbor-boyfriend-diary",
+    "/detail/promise-on-the-track",
+    "/detail/realm-of-falling-stars",
+    "/detail/reincarnation-across-worlds",
+    "/detail/secret-on-the-report-card",
+    "/detail/silent-witness",
+    "/detail/splendor-of-the-prince-mansion",
+    "/detail/strawberry-first-love",
+    "/detail/that-summer-i-met-you",
+    "/detail/the-day-i-transferred",
+    "/detail/the-generals-wife-wants-divorce",
+    "/detail/the-healer-enters-the-palace",
+    "/detail/the-realm-as-betrothal",
+    "/detail/the-seventh-room",
+    "/detail/trial-of-the-gods",
+    "/detail/twin-of-fire-and-ice",
+    "/faq"
+  ],
+  "route_count": 29,
+  "missing_assets": [],
+  "warnings": [
+    "缺失的非关键本地资源：/vite.svg"
+  ]
+}
